@@ -24,31 +24,38 @@ header {
     align-items: center;
     border-bottom: 1px solid #004857;
     max-width: 1000px;
-
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 .grid {
     grid-gap: 50px;
 }
 
-main,
-footer {
+main {
     width: 840px;
     margin: 0 auto;
 }
 
-h1,
+h1 {
+    position: absolute;
+    font-family: var(--font-titulo);
+    color: var(--cor-primaria);
+    text-align: center;
+}
+
 h2 {
     font-family: var(--font-titulo);
     color: var(--cor-primaria);
     text-align: center;
+
 }
 
 .flex {
     background-color: #fff;
     display: flex;
     justify-content: center;
-    align-items: center;
+
 }
 
 nav {
@@ -62,12 +69,22 @@ nav {
 
 }
 
-p,
-section,
+nav a {
+    letter-spacing: normal;
+    display: flex;
+    flex-flow: column;
+}
+
 article {
     margin: 16px;
     padding: 8px;
 
+}
+
+p,
+section {
+    margin: 16px;
+    padding: 8px;
 }
 
 .redes-sociais a {
@@ -104,11 +121,30 @@ img {
     width: 125px;
     height: auto;
     padding: 2px;
-    float: none;
+}
+
+section img {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 125px;
+    height: auto;
+    padding: 2px;
+    right: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 footer {
     display: grid;
     align-items: center;
+    width: 840px;
+    margin: 0 auto;
 
+}
+
+footer img {
+    display: flex;
+    right: 10px;
+    flex-direction: row;
 }
