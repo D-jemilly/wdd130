@@ -30,3 +30,7 @@ body {
 .item3 {
     min-height: 300px;
 }
+
+.flex-start {
+    margin-inline-start: 100px;
+}
