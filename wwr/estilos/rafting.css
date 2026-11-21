@@ -16,7 +16,21 @@ body {
     color: var(--cor-destaque1);
 }
 
-header,
+header {
+    width: 840px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    border-bottom: 1px solid #004857;
+    max-width: 1000px;
+
+}
+
+.grid {
+    grid-gap: 50px;
+}
+
 main,
 footer {
     width: 840px;
@@ -30,12 +44,30 @@ h2 {
     text-align: center;
 }
 
-nav,
+.flex {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    margin: 16 px;
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    text-decoration: none;
+    display: flex;
+
+}
+
 p,
 section,
 article {
     margin: 16px;
     padding: 8px;
+
 }
 
 .redes-sociais a {
@@ -73,4 +105,10 @@ img {
     height: auto;
     padding: 2px;
     float: none;
+}
+
+footer {
+    display: grid;
+    align-items: center;
+
 }
