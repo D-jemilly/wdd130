@@ -121,13 +121,9 @@ img {
     width: 125px;
     height: auto;
     padding: 2px;
-}
-
-section img {
-    display: flex;
-    flex-direction: column-reverse;
+    display: block;
     align-items: center;
-    width: 125px;
+    width: 200px;
     height: auto;
     padding: 2px;
     right: 20px;
